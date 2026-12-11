@@ -1,8 +1,37 @@
 {
  "version": 1,
- "updated": "2026-11-12",
+ "updated": "2026-12-11",
  "notice": "",
  "news": [
+  {
+   "date": "2026-12-02",
+   "kind": "fda",
+   "title": "FDA now says it has death reports tied to retatrutide products",
+   "summary": "FDA updated its page on unapproved GLP-1 drugs: it has received adverse event reports, including reports of death, from people who used retatrutide products, including vials labeled for research or not for human use. FDA calls these products of unknown quality and urges people not to buy them. The same page says that as of Oct 31 2026 it had more than 1,150 adverse event reports tied to compounded semaglutide and more than 900 tied to compounded tirzepatide, and that it uses import alert 66-80 to stop GLP-1 ingredients with quality concerns at the border. Retatrutide is still not approved; Lilly plans to file in Q1 2027.",
+   "url": "https://www.fda.gov/drugs/postmarket-drug-safety-information-patients-and-providers/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss",
+   "tags": [
+    "retatrutide",
+    "semaglutide",
+    "tirzepatide",
+    "cagrilintide"
+   ]
+  },
+  {
+   "date": "2026-11-13",
+   "kind": "fda",
+   "title": "HHS peptide policy: comment period closed; still not on the 503A list",
+   "summary": "The HHS interim enforcement policy for BPC-157, TB-500, KPV, MOTS-c, Semax and Epitalon was published in the Federal Register on Oct 30 (docket HHS-OASH-2026-0496) and public comments closed Nov 13. It stays a draft/interim policy: it does not approve any peptide and does not add any to the 503A bulks list, which still needs a proposed rule, comment and a final rule. I found no proposed rule as of Dec 10. DSIP was voted down by the July panel and is not covered.",
+   "url": "https://www.federalregister.gov/documents/2026/10/30/2026-22192/enforcement-discretion-policy-regarding-503a-compounding-using-certain-peptide-bulk-drug-substances",
+   "tags": [
+    "bpc157",
+    "tb500",
+    "kpv",
+    "semax",
+    "epithalon",
+    "motsc",
+    "dsip"
+   ]
+  },
   {
    "date": "2026-11-12",
    "kind": "new",
@@ -10,6 +39,19 @@
    "summary": "Pre-mixed 10 mL vial, 526 mg total per mL. The calculator converts mL to units. No published dose exists; the range shown is common clinic practice.",
    "url": "",
    "tags": []
+  },
+  {
+   "date": "2026-11-09",
+   "kind": "safety",
+   "title": "FDA orders an eye-risk (NAION) warning on every GLP-1 drug",
+   "summary": "FDA is requiring all GLP-1 receptor agonist labels (semaglutide, tirzepatide, dulaglutide, liraglutide, orforglipron and others) to add a warning about NAION, a rare sudden vision loss in one eye. Its analysis of 126 randomized trials found 6.4 cases per 100,000 person-years on these drugs. Tell a doctor right away about sudden vision loss; FDA says to consider stopping the drug if NAION occurs.",
+   "url": "https://www.visionmonday.com/latest-news/article/fda-requires-manufacturers-to-add-a-warning-label-to-glp-1-drugs-about-risk-of-developing-naion-1/",
+   "tags": [
+    "semaglutide",
+    "tirzepatide",
+    "dulaglutide",
+    "liraglutide"
+   ]
   },
   {
    "date": "2026-11-08",
@@ -20,10 +62,30 @@
    "tags": []
   },
   {
+   "date": "2026-11-04",
+   "kind": "fda",
+   "title": "CagriSema: still no FDA decision; Novo expects Q4 2026",
+   "summary": "Novo Nordisk's Q3 report (Nov 4) still lists the US decision for CagriSema in Q4 2026 and a US launch in early 2027 if approved. FDA has not published a decision date, and I found no approval as of Dec 10. Cagrilintide on its own cannot be compounded, per FDA.",
+   "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=916470",
+   "tags": [
+    "cagrilintide",
+    "cagrisema",
+    "semaglutide"
+   ]
+  },
+  {
    "date": "2026-11-01",
    "kind": "new",
    "title": "47 more peptides added from your price list, with FDA status and sources",
    "summary": "Reference cards for more peptides: growth and muscle peptides, bioregulators, immune and repair peptides, blends and supplement-type injectables. None has a calculator. Each card lists FDA status, the human evidence found, risks, and source links, and anything that could not be verified is marked 'not verified'.",
+   "url": "",
+   "tags": []
+  },
+  {
+   "date": "2026-11-01",
+   "kind": "new",
+   "title": "Update feed and live study lookups added",
+   "summary": "This app now reads a small updates file for news, status changes and new peptides, and each peptide page can run a live check of PubMed, ClinicalTrials.gov and the FDA's drug database. Nothing here changes your saved vials.",
    "url": "",
    "tags": []
   },
@@ -41,14 +103,6 @@
     "epithalon",
     "motsc"
    ]
-  },
-  {
-   "date": "2026-11-01",
-   "kind": "new",
-   "title": "Update feed and live study lookups added",
-   "summary": "This app now reads a small updates file for news, status changes and new peptides, and each peptide page can run a live check of PubMed, ClinicalTrials.gov and the FDA's drug database. Nothing here changes your saved vials.",
-   "url": "",
-   "tags": []
   },
   {
    "date": "2026-10-22",
@@ -129,6 +183,19 @@
    ]
   },
   {
+   "date": "2026-04-01",
+   "kind": "fda",
+   "title": "Approved this year: Foundayo (orforglipron) pill, Wegovy HD, oral Wegovy",
+   "summary": "FDA approved Lilly's once-daily pill Foundayo (orforglipron, a non-peptide GLP-1) for obesity on Apr 1 2026. Wegovy HD (semaglutide 7.2 mg) was approved in March 2026, and the Wegovy pill in December 2025. Retatrutide, CagriSema and survodutide are not approved.",
+   "url": "https://investor.lilly.com/news-releases/news-release-details/fda-approves-lillys-foundayotm-orforglipron-only-glp-1-pill",
+   "tags": [
+    "semaglutide",
+    "retatrutide",
+    "cagrilintide",
+    "survodutide"
+   ]
+  },
+  {
    "date": "2025-12-01",
    "kind": "fda",
    "title": "CagriSema: FDA application filed, still under review",
@@ -145,38 +212,78 @@
  "append": {
   "bpc157": {
    "notes": [
-    "HHS interim policy (Oct 28 2026): will not enforce against 503A compounding of this peptide with a patient prescription, an FDA-registered cGMP source and a certificate of analysis. Not an approval; research-labeled and supplement sales are not covered."
+    "HHS interim policy (Oct 28 2026; Federal Register Oct 30): will not enforce against 503A compounding of this peptide with a patient prescription, an FDA-registered cGMP source and a certificate of analysis. Not an approval; research-labeled and supplement sales are not covered. Public comments closed Nov 13; the peptide is still not on the 503A bulks list (I found no proposed rule as of Dec 10)."
    ],
    "evidence": "",
    "sources": [
+    "https://www.federalregister.gov/documents/2026/10/30/2026-22192/enforcement-discretion-policy-regarding-503a-compounding-using-certain-peptide-bulk-drug-substances",
     "https://www.beckershospitalreview.com/glp-1s/hhs-allows-compounding-of-6-unapproved-peptides/"
    ]
   },
   "tb500": {
    "notes": [
-    "HHS interim policy (Oct 28 2026): will not enforce against 503A compounding of this peptide with a patient prescription, an FDA-registered cGMP source and a certificate of analysis. Not an approval; research-labeled and supplement sales are not covered."
+    "HHS interim policy (Oct 28 2026; Federal Register Oct 30): will not enforce against 503A compounding of this peptide with a patient prescription, an FDA-registered cGMP source and a certificate of analysis. Not an approval; research-labeled and supplement sales are not covered. Public comments closed Nov 13; the peptide is still not on the 503A bulks list (I found no proposed rule as of Dec 10)."
    ],
    "evidence": "",
    "sources": [
+    "https://www.federalregister.gov/documents/2026/10/30/2026-22192/enforcement-discretion-policy-regarding-503a-compounding-using-certain-peptide-bulk-drug-substances",
     "https://www.beckershospitalreview.com/glp-1s/hhs-allows-compounding-of-6-unapproved-peptides/"
    ]
   },
   "kpv": {
    "notes": [
-    "HHS interim policy (Oct 28 2026): will not enforce against 503A compounding of this peptide with a patient prescription, an FDA-registered cGMP source and a certificate of analysis. Not an approval; research-labeled and supplement sales are not covered."
+    "HHS interim policy (Oct 28 2026; Federal Register Oct 30): will not enforce against 503A compounding of this peptide with a patient prescription, an FDA-registered cGMP source and a certificate of analysis. Not an approval; research-labeled and supplement sales are not covered. Public comments closed Nov 13; the peptide is still not on the 503A bulks list (I found no proposed rule as of Dec 10)."
    ],
    "evidence": "",
    "sources": [
+    "https://www.federalregister.gov/documents/2026/10/30/2026-22192/enforcement-discretion-policy-regarding-503a-compounding-using-certain-peptide-bulk-drug-substances",
     "https://www.beckershospitalreview.com/glp-1s/hhs-allows-compounding-of-6-unapproved-peptides/"
    ]
   },
   "semax": {
    "notes": [
-    "HHS interim policy (Oct 28 2026): will not enforce against 503A compounding of this peptide with a patient prescription, an FDA-registered cGMP source and a certificate of analysis. Not an approval; research-labeled and supplement sales are not covered."
+    "HHS interim policy (Oct 28 2026; Federal Register Oct 30): will not enforce against 503A compounding of this peptide with a patient prescription, an FDA-registered cGMP source and a certificate of analysis. Not an approval; research-labeled and supplement sales are not covered. Public comments closed Nov 13; the peptide is still not on the 503A bulks list (I found no proposed rule as of Dec 10)."
    ],
    "evidence": "",
    "sources": [
+    "https://www.federalregister.gov/documents/2026/10/30/2026-22192/enforcement-discretion-policy-regarding-503a-compounding-using-certain-peptide-bulk-drug-substances",
     "https://www.beckershospitalreview.com/glp-1s/hhs-allows-compounding-of-6-unapproved-peptides/"
+   ]
+  },
+  "retatrutide": {
+   "notes": [
+    "Not approved. Lilly plans to submit to FDA in Q1 2027, so no FDA decision is expected in 2026. FDA said on Dec 2 2026 it has adverse event reports, including deaths, from people using retatrutide products, including research-labeled vials. FDA also says retatrutide cannot be used in compounding."
+   ],
+   "evidence": "",
+   "sources": [
+    "https://www.fda.gov/drugs/postmarket-drug-safety-information-patients-and-providers/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss"
+   ]
+  },
+  "semaglutide": {
+   "notes": [
+    "Nov 9 2026: FDA required a class-wide label warning for NAION (sudden vision loss in one eye). Report any sudden vision loss right away."
+   ],
+   "evidence": "",
+   "sources": [
+    "https://www.visionmonday.com/latest-news/article/fda-requires-manufacturers-to-add-a-warning-label-to-glp-1-drugs-about-risk-of-developing-naion-1/"
+   ]
+  },
+  "tirzepatide": {
+   "notes": [
+    "Nov 9 2026: FDA required a class-wide label warning for NAION (sudden vision loss in one eye). Report any sudden vision loss right away."
+   ],
+   "evidence": "",
+   "sources": [
+    "https://www.visionmonday.com/latest-news/article/fda-requires-manufacturers-to-add-a-warning-label-to-glp-1-drugs-about-risk-of-developing-naion-1/"
+   ]
+  },
+  "cagrilintide": {
+   "notes": [
+    "Novo's Nov 4 2026 report still expects an FDA decision on CagriSema in Q4 2026 (launch early 2027 if approved). No approval found as of Dec 10 2026."
+   ],
+   "evidence": "",
+   "sources": [
+    "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=916470"
    ]
   }
  },
@@ -773,7 +880,7 @@
    "notes": [
     "What it is: synthetic tetrapeptide AEDG, designed from epithalamin (bovine pineal extract) by V. Khavinson's group in St. Petersburg. Vendor 'NA Epithalon Amidate' is a chemically modified form (N-acetyl, C-terminal amide); the same peptide with added protecting groups.",
     "US status: not FDA-approved. FDA advisory committee (PCAC) voted Jul 24 2026 to recommend adding epitalon to the 503A bulks list for insomnia; reports give the tally as 7-4 (STAT) or 7-5 with 1 abstention (RAPS). FDA staff had recommended against. Votes are non-binding.",
-    "Epitalon was on the list of 12 peptides FDA planned (Apr 15 2026 notice) to remove from Category 2. On Oct 28 2026 HHS announced interim enforcement discretion letting 503A pharmacies compound epitalon acetate (SC/IM, intermittent courses) on a patient-specific prescription. No end date; not an approval. Federal Register publication was scheduled Oct 30 (not verified).",
+    "Epitalon was on the list of 12 peptides FDA planned (Apr 15 2026 notice) to remove from Category 2. On Oct 28 2026 HHS announced interim enforcement discretion letting 503A pharmacies compound epitalon acetate (SC/IM, intermittent courses) on a patient-specific prescription. No end date; not an approval. Published in the Federal Register Oct 30; comments closed Nov 13; still not on the 503A bulks list.",
     "The enforcement policy covers epitalon acetate only as listed. It does not cover sales as research chemicals or supplements. The amidate variant is a different molecule; it appears outside the listed identity (not verified by FDA text).",
     "Human evidence: a July 2026 preprint review (not peer reviewed) found no human RCTs, PK studies or registered trials of synthetic epitalon. It cites three small reports (night-shift workers, elderly melatonin, retinitis pigmentosa). Larger cohort data (n=266, 6-8 yrs) are for epithalamin, not the pure peptide, and were unblinded.",
     "Lab evidence: rodent lifespan extension and telomerase activation in human cell lines are reported, mostly by Khavinson's group; one 2025 independent cell study reportedly replicated telomerase activation (from the review; not independently checked).",

@@ -150,3 +150,9 @@ Update this file in the same commit as every change.
 
 ## 2026-11-18d — "Whose vials" picker actually filters
 - Steve screenshot: picked David (1) and the full list stayed. The picker had NO change handler, so pdg:whoSel was never saved. Added one: choosing a person saves it and shows only their vials; "+ Add a person" opens the Add vial form on the new-person box. sw pdg-v54, VER 2026-11-18d.
+
+## 2026-12-11a — FDA/approvals refresh (feed + stale notes)
+- Steve: "make sure it's up to date. FDA approvals. Recent". Researched through Dec 10 2026.
+- updates.json: updated 2026-12-11; added news: Dec 2 FDA retatrutide death reports/unapproved GLP-1 page, Nov 13 HHS policy comment close (FR 2026-22192, not on 503A list), Nov 9 class NAION warning, Nov 4 CagriSema still pending (Novo: Q4 2026), Apr 1 2026 approvals roundup (Foundayo, Wegovy HD, oral Wegovy). Appended notes to bpc157/tb500/kpv/semax (comment close), retatrutide, semaglutide, tirzepatide, cagrilintide; epithalon FR note fixed.
+- index.html: removed "decision pending" in BPC-157/TB-500/KPV notes (now says HHS paused enforcement Oct 28); cagrilintide text now "as of Dec 10". VER 2026-12-11a, sw cache pdg-v55.
+- Unverified: acting commissioner change (secondary source only) — not added to app.
